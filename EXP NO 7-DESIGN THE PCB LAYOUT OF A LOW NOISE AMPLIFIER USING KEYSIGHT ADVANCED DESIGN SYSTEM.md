@@ -8,8 +8,14 @@
 <img width="605" height="150" alt="image" src="https://github.com/user-attachments/assets/e78b71c6-a340-4403-b5b3-32229f251f05" />
 
 
-## ADS circuit diagram
+## ADS CIRCUIT DIAGRAM
 
-## output waveforms
+<img width="2329" height="1942" alt="image" src="https://github.com/user-attachments/assets/1d10b37a-955d-4fdc-a353-a3cdb9e08ab9" />
+
+## OUTPUT WAVEFORM
+
+<img width="2560" height="1469" alt="image" src="https://github.com/user-attachments/assets/c06bb4d0-8dcf-4b83-81e1-b56776186da2" />
 
 ## result
+<img width="1344" height="678" alt="image" src="https://github.com/user-attachments/assets/cd2f691b-1d02-4fdd-86f3-b9492f541a61" />
+
